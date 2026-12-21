@@ -97,13 +97,6 @@ Hey there! I'm a passionate developer who loves building practical applications 
 
 </div>
 
-🐍 Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/dnyaneshwar7779/dnyaneshwar7779/output/github-snake-dark.svg" width="100%" alt="Contribution Snake"/>
-
-</div>
 
 💡 My Developer Journey
 
